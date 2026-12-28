@@ -1,0 +1,10 @@
+title = "canary-watch gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Intentional synthetic CANARY-* decoy templates in src/canary_watch/decoys.py"
+paths = [
+  '''^src/canary_watch/decoys\.py$''',
+]
