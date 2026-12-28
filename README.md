@@ -65,6 +65,8 @@ Detects a local process (for example, a prompt-injected AI agent) opening decoy 
 
 ## Security
 
+Run `python3 scripts/verify_claims.py` to re-derive every claim in this README (zero runtime dependencies, 5-scenario Attack Museum, and pytest suite).
+
 See [SECURITY.md](SECURITY.md).
 
 ## License
